@@ -19,12 +19,17 @@ the App interface is :
 class App{
   // internals
   -title:String
+  -thread:Thread
+
+  // Constructor
+  +App(title:String)
 
   // Graphics
   -buffer:BufferedImage
   -viewport:Rectangle
   -draw2Screen()
   -clearRenderingBuffer()
+  -parseArgs(args:String[])
 
   // Loop mechanism
   +run()
@@ -36,6 +41,9 @@ class App{
   +keyPressed(KeyEvent e)
   +keyReleased(KeyEvent e)
   +keyTyped(KeyEvent e)
+
+  //entry Point
+  +main(args:String[])
 }
 ```
 *Pseudo code of App signature*
