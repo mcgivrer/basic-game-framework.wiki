@@ -13,7 +13,7 @@ void run(){
     input();
     update();
     render();
-    drawToBuffer();
+    drawToScreen();
   }
   dispose();
 }
@@ -35,7 +35,7 @@ class App{
   // Graphics
   -buffer:BufferedImage
   -viewport:Rectangle
-  -draw2Screen()
+  -drawToScreen()
   -clearRenderingBuffer()
   -parseArgs(args:String[])
 
