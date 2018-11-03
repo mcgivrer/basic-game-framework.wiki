@@ -1,3 +1,7 @@
+# The Game State and its Manager
+
+## Introduction
+
 The **GameStateManager** is a concept used to add multiple gameplay to a game without changing all the core process, but integrate a state machine to switch between those states.
 
 All start by a contract where is defined call structure of a state. We are going to call this a **GameState**.
