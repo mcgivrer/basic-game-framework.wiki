@@ -1,7 +1,7 @@
 [Home](Home)
 * [App](Application)
   * [GameObject](gameobject)
-  * [InputListener](inputlistener)
+  * [InputListener](input-listener)
   * [GameStateManager](gsm)
 
 Coming Next ..
