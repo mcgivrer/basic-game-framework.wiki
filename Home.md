@@ -25,6 +25,10 @@ All is around **App**, **GameState**, **GameObject**, some **Physic**'s and some
 
 - [GameStateManager](gsm)
 
+### Camera
+
+- a [Camera](camera) to track and follow object
+
 ## ECS
 
 The **E**ntity **C**omponent **S**ystem is one of the best pattern in any game. here is how to implements and use it to bring new services to your game.
