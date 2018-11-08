@@ -7,6 +7,7 @@
   * [Render](render) *WIP*
 
 Coming Next ..
+  * [Camera](camera) object
 * [ECS]
   * [Physic Engine](system-physic)
   * [Collision Manager](system-collision)
